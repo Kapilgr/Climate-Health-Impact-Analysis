@@ -11,11 +11,10 @@ This comprehensive dataset tracks the relationship between climate events and he
 
 # Quick Start
 - In jupyter notebook file:
-```bash
  import pandas as pd
  df = pd.read_csv('original_dataset.csv')
  print(df.info())
-```
+
 
 # Use Cases
 
